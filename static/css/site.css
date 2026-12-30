@@ -2945,8 +2945,26 @@ body {
 }
 
 .corporate-hero .hero-actions {
-    justify-content: flex-start;
-    margin-top: 34px;
+    position: absolute;
+    z-index: 3;
+    right: max(24px, calc((100vw - 1320px) / 2));
+    bottom: 64px;
+    width: min(47vw, 660px);
+    justify-content: space-between;
+    margin: 0;
+}
+
+.corporate-hero .hero-actions .btn {
+    min-width: 48%;
+    min-height: 54px;
+    font-size: 1rem;
+}
+
+.hero-operations,
+.operations-window,
+.operations-status,
+.capabilities-band {
+    display: none !important;
 }
 
 .proof-strip {
@@ -3109,7 +3127,8 @@ body {
 }
 
 .footer-brand img {
-    width: 230px;
+    width: 180px;
+    max-width: 100%;
 }
 
 @media (max-width: 991.98px) {
@@ -3139,6 +3158,21 @@ body {
     .corporate-hero h1 {
         font-size: clamp(2.35rem, 12vw, 4.2rem);
         letter-spacing: -.04em;
+    }
+
+    .corporate-hero .hero-actions {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        margin: 28px 20px 18px;
+        padding-right: 40px;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .corporate-hero .hero-actions .btn {
+        min-width: 220px;
     }
 
     .proof-grid {

@@ -47,7 +47,7 @@ $siteDescription = 'AI, software, cloud, research, and sustainable infrastructur
         <div class="container footer-grid">
             <div>
                 <a class="footer-brand" href="<?= e(url()) ?>">
-                    <img src="<?= e(url('assets/pandbox-logo-dark.png')) ?>" alt="Pandbox Inc.">
+                    <img src="<?= e(url('assets/pandbox-nav-logo.png')) ?>" alt="Pandbox Inc.">
                 </a>
                 <p>Unboxing Hope in Technology.</p>
             </div>

@@ -9,24 +9,14 @@
         <source src="{% static 'media/pandbox-operations.mp4' %}" type="video/mp4">
     </video>
     <button class="hero-reel-toggle" type="button" aria-label="Pause background video" aria-pressed="false"><i class="bi bi-pause-fill"></i><span>Pause</span></button>
-    <div class="hero-operations" aria-hidden="true">
-        <div class="operations-window">
-            <div class="window-bar"><span></span><span></span><span></span><b>Pandbox / Operations</b></div>
-            <div class="terminal-line"><em>01</em><code>AI agent → lead qualification</code><strong>LIVE</strong></div>
-            <div class="terminal-line"><em>02</em><code>API gateway → PostgreSQL</code><strong>SYNC</strong></div>
-            <div class="terminal-line"><em>03</em><code>QA suite → deployment</code><strong>PASS</strong></div>
-            <div class="operations-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </div>
-        <div class="operations-status"><span>System uptime</span><strong>99.98%</strong><small>All services operational</small></div>
-    </div>
     <div class="container hero-content">
         <p class="hero-kicker">Pandbox Inc. / Digital &amp; Infrastructure</p>
         <h1><span>Unboxing Hope</span><br> in Technology.</h1>
         <p class="hero-intro">Software, AI, cloud operations, research, and physical infrastructure designed as one dependable operating system.</p>
-        <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="{% url 'services' %}">Explore services <i class="bi bi-arrow-down"></i></a>
-            <a class="btn btn-outline-light btn-lg" href="{% url 'contact' %}">Book a demo</a>
-        </div>
+    </div>
+    <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="{% url 'services' %}">Explore services <i class="bi bi-arrow-down"></i></a>
+        <a class="btn btn-outline-light btn-lg" href="{% url 'contact' %}">Book a demo</a>
     </div>
 </section>
 
@@ -70,7 +60,7 @@
 <section class="site-section" id="latest-articles">
     <div class="container">
         <div class="section-heading d-flex flex-column flex-md-row justify-content-between gap-3">
-            <div><p class="eyebrow">From the blog</p><h2>Latest ideas and field notes.</h2></div>
+            <div><p class="eyebrow">Editorial picks</p><h2>Most Popular Blogs.</h2></div>
             <a class="btn btn-outline-dark align-self-md-end" href="{% url 'blog_list' %}">Read all articles</a>
         </div>
         <div class="row g-4">
@@ -79,41 +69,6 @@
     </div>
 </section>
 {% endif %}
-
-<section class="capabilities-band" id="offerings">
-    <div class="container">
-        <div class="capability-heading">
-            <p class="eyebrow">Priority capabilities</p>
-            <h2>Software intelligence meets physical infrastructure.</h2>
-        </div>
-        <div class="capability-layout">
-            <div class="capability-intro">
-                <p class="lead">Pandbox operates across the full stack: the interface people use, the data systems behind it, and the energy and field infrastructure beneath it.</p>
-                <a class="text-link" href="{% url 'services' %}">View every capability <i class="bi bi-arrow-right"></i></a>
-            </div>
-            <ol class="capability-list">
-                <li><span>01</span><div><h3>AI Chatbots &amp; Agents</h3><p>Lead capture, operations workflows, and always-on customer response.</p></div></li>
-                <li><span>02</span><div><h3>QA, SDET &amp; Cloud</h3><p>Testing systems, CI/CD, containers, APIs, and dependable releases.</p></div></li>
-                <li><span>03</span><div><h3>DBA &amp; Data Engineering</h3><p>PostgreSQL operations, indexing, integrations, storage, and analytics.</p></div></li>
-                <li><span>04</span><div><h3>PV, IoT &amp; Field Systems</h3><p>Solar design, electricals, CCTV, telemetry, commissioning, and field proof.</p></div></li>
-            </ol>
-        </div>
-    </div>
-</section>
-
-<section class="infrastructure-band">
-    <div class="container infrastructure-layout">
-        <div class="infrastructure-media">
-            <img src="{% static 'images/pandbox-flyer.png' %}" alt="Pandbox digital and sustainable infrastructure capability">
-        </div>
-        <div class="infrastructure-copy">
-            <p class="eyebrow">Physical + digital</p>
-            <h2>Infrastructure you can inspect, measure, and maintain.</h2>
-            <p>PV system design, electrical systems, CCTV, and IoT instrumentation become a connected physical twin for software operations.</p>
-            <dl><div><dt>4</dt><dd>Connected disciplines</dd></div><div><dt>End-to-end</dt><dd>Design through delivery</dd></div></dl>
-        </div>
-    </div>
-</section>
 
 <section class="technology-section" id="technology">
     <div class="container">
