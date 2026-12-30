@@ -44,8 +44,8 @@ for path in (
     status, _, body = get(path)
     assert status == 200, f"{path} returned {status}"
     if path == "/":
-        assert b"Pandora Deployed Inc" in body
-        assert b"Sustainable &amp; renewable energy" in body
+        assert b"Pandbox Inc." in body
+        assert b"Software intelligence meets physical infrastructure" in body
 
 try:
     get("/not-a-real-page")
