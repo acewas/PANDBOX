@@ -6,19 +6,11 @@
     <div class="container hero-content">
         <p class="hero-kicker">Pandbox Inc. / Digital &amp; Infrastructure</p>
         <h1><span>Unboxing Hope</span><br> in Technology.</h1>
-        <p class="hero-intro">Software, AI, cloud operations, research, and physical infrastructure designed as one dependable operating system.</p>
+        <p class="hero-intro">Integration and Automation of Software, AI, Cloud, Research, and Sustainable Infrastructure.</p>
     </div>
     <div class="hero-actions">
         <a class="button button-gold" href="<?= e(url('services')) ?>">Explore services <i class="bi bi-arrow-down"></i></a>
         <a class="button button-outline" href="<?= e(url('contact')) ?>">Book a demo</a>
-    </div>
-</section>
-
-<section class="proof-strip">
-    <div class="container proof-grid">
-        <div><strong>AI + Software</strong><span>Agents, APIs, Django, QA</span></div>
-        <div><strong>Cloud Operations</strong><span>CI/CD, containers, DBA</span></div>
-        <div><strong>Field Systems</strong><span>PV, CCTV, IoT, electrical</span></div>
     </div>
 </section>
 
@@ -30,25 +22,6 @@
         <div><strong>100%</strong><span>Client Focus</span></div>
     </div>
 </section>
-
-<?php if ($projects !== []): ?>
-    <section class="section section-soft" id="completed-projects">
-        <div class="container">
-            <div class="section-heading">
-                <p class="eyebrow">Projects completed</p>
-                <h2>Work built for real-world impact.</h2><a class="text-link" href="<?= e(url('projects')) ?>">View all projects <i class="bi bi-arrow-right"></i></a>
-            </div>
-            <div class="card-grid">
-                <?php foreach ($projects as $project): ?>
-                    <article class="content-card"><span class="category"><?= e(ucfirst($project['project_type'])) ?></span>
-                        <h3><?= e($project['title']) ?></h3>
-                        <p><?= e($project['summary']) ?></p><span class="meta"><?= e($project['location']) ?><?= $project['project_year'] ? ' / ' . e($project['project_year']) : '' ?></span>
-                    </article>
-                <?php endforeach; ?>
-            </div>
-        </div>
-    </section>
-<?php endif; ?>
 
 <?php if ($posts !== []): ?>
     <section class="section" id="latest-articles">
@@ -71,9 +44,7 @@
 <section class="section technology-section">
     <div class="container panel">
         <div class="section-intro">
-            <p class="eyebrow">Built with the right tools</p>
             <h2>Our technology stack</h2>
-            <p>Modern, proven technologies for dependable and future-ready work.</p>
         </div>
         <div class="technology-grid">
             <?php foreach (['Python', 'C++', 'SQL', 'R', 'VS Code', 'PyCharm', 'WSL', 'Linux', 'AWS', 'Azure', 'Google Cloud', 'Docker', 'Kubernetes', 'Django', 'PV systems', 'Git', 'SketchUp', 'HOMER', 'LLMs', 'Word', 'PowerPoint'] as $technology): ?>

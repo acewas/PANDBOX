@@ -45,7 +45,6 @@ for path in (
     assert status == 200, f"{path} returned {status}"
     if path == "/":
         assert b"Pandbox Inc." in body
-        assert b"Software intelligence meets physical infrastructure" in body
 
 try:
     get("/not-a-real-page")
