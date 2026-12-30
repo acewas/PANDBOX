@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 $configFile = dirname(__DIR__) . '/config.local.php';
@@ -57,7 +58,7 @@ function db(): PDO
     $name = trim((string)($config['database_name'] ?? ''));
     $user = trim((string)($config['database_user'] ?? ''));
     $password = (string)($config['database_password'] ?? '');
-    if ($host === '' || $name === '' || $user === '' || $password === '') {
+    if ($host === '' || $name === '' || $user === '') {
         throw new RuntimeException('Database configuration is incomplete.');
     }
 

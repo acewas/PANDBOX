@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 require __DIR__ . '/includes/bootstrap.php';
@@ -236,7 +237,7 @@ function handle_public_post(PDO $pdo, string $path): never
             }
             $stmt = $pdo->prepare('INSERT INTO newsletter_subscribers (email) VALUES (?) ON DUPLICATE KEY UPDATE is_active = 1');
             $stmt->execute([$email]);
-            flash('You are subscribed to Pandora Deployed Inc updates.');
+            flash('You are subscribed to Pandbox Inc. updates.');
             redirect(safe_return_path());
         }
 
