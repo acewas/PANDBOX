@@ -23,7 +23,7 @@ $siteDescription = 'AI, software, cloud, research, and sustainable infrastructur
     <header class="site-header">
         <nav class="container nav-shell" aria-label="Main navigation">
             <a class="brand" href="<?= e(url()) ?>" aria-label="Pandbox Inc. home">
-                <img class="brand-mark" src="<?= e(url('assets/pandbox-logo-dark.png')) ?>" alt="Pandbox Inc.">
+                <img class="brand-mark" src="<?= e(url('assets/pandbox-nav-logo.png')) ?>" alt="Pandbox Inc.">
             </a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links">Menu</button>
             <div class="nav-links" id="primary-links">

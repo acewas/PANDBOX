@@ -6,8 +6,11 @@
 
             <div class="col-md-4">
 
-                <a class="footer-brand" href="/">PANDORA <strong>DEPLOYED INC</strong></a>
-                <p>Unboxing unleashed potential through software, sustainable energy, research, and skills development.</p>
+                <a class="footer-brand" href="/">
+                    {% load static %}
+                    <img src="{% static 'images/pandbox-logo-dark.png' %}" alt="Pandbox Inc.">
+                </a>
+                <p>Unboxing Hope in Technology.</p>
 
             </div>
 
@@ -43,7 +46,7 @@
 
         <hr>
 
-        <p class="copyright">© {% now "Y" %} Pandora Deployed Inc. Your ideas. Our skills. Innovation.</p>
+        <p class="copyright">© {% now "Y" %} Pandbox Inc. Digital services and sustainable infrastructure.</p>
 
     </div>
 
